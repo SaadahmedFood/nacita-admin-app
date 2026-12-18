@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ناسيتا — البيانات</string>
+    <string name="error_title">مفيش اتصال بالإنترنت</string>
+    <string name="error_body">اتأكد إن النت شغال وبعدين جرّب تاني.</string>
+    <string name="error_retry">إعادة المحاولة</string>
+    <string name="external_link_error">مش لاقي تطبيق يفتح اللينك ده.</string>
+</resources>
