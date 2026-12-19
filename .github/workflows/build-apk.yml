@@ -37,22 +37,22 @@ jobs:
       - name: Collect APK
         run: |
           mkdir -p out
-          cp app/build/outputs/apk/debug/app-debug.apk out/nacita-admin-1.0.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk out/nacita-admin-1.1.0.apk
           ls -l out
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: nacita-admin-apk
-          path: out/nacita-admin-1.0.0.apk
+          path: out/nacita-admin-1.1.0.apk
           if-no-files-found: error
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: Nacita Admin 1.0.0
+          tag_name: v1.1.0
+          name: Nacita Admin 1.1.0
           body: |
-            تطبيق لوحة بيانات ناسيتا — نسخة 1.0.0
-            لوحة تسجيلات ناسيتا محمية بكود دخول، بتفتح جوه التطبيق.
-          files: out/nacita-admin-1.0.0.apk
+            تطبيق لوحة بيانات ناسيتا — نسخة 1.1.0
+            الصفحة بقت على GitHub Pages، والتطبيق بيفتحها جوه نفسه. لوحة التسجيلات محمية بكود دخول.
+          files: out/nacita-admin-1.1.0.apk

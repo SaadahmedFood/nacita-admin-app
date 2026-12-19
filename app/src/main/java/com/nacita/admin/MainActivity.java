@@ -26,14 +26,14 @@ import android.widget.Toast;
 import android.app.Activity;
 
 /**
- * Nacita intake app: a thin native shell around the live intake form.
- * The form itself lives at HOME_URL, so terms, consent and submissions
- * always match the published page and never need a new APK.
+ * Nacita admin app: a thin native shell around the data page.
+ * The page itself lives at HOME_URL (GitHub Pages), so the design and the
+ * API it calls always match the published page and never need a new APK.
  */
 public class MainActivity extends Activity {
 
-    private static final String HOME_URL = "https://script.google.com/macros/s/AKfycbzBwDyooRAsO-MI-iB4eRYBPw5GB1xQGdEPHcfYho04JtWbmhdO4WUDr71q0kqGWTvw/exec?page=data";
-    private static final String HOME_HOST = "script.google.com";
+    private static final String HOME_URL = "https://saadahmedfood.github.io/nacita-admin/";
+    private static final String HOME_HOST = "saadahmedfood.github.io";
     private static final String API_HOST = "script.google.com";
 
     private WebView web;
